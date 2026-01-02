@@ -1,0 +1,27 @@
+h1
+{
+    color: rgb(177, 50, 0);
+}
+
+#para
+{
+    color: blueviolet;
+}
+
+.heading
+{
+    background-color: beige;
+}
+
+*
+{
+    font-style: italic;
+    background-color: rgb(184, 221, 238);
+}
+
+div, h3
+{
+    background-color: rgb(255, 252, 99);
+    text-decoration: underline dashed 2px rgb(255, 78, 78);
+    text-align: center;
+}
